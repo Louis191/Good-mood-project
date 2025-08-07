@@ -1,0 +1,34 @@
+name: music_app
+description: A new Flutter project.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.1.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  shared_preferences: ^2.2.0
+  font_awesome_flutter: ^10.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/login.png
+    - assets/images/sad.png
+    - assets/images/relax.png
+    - assets/images/piano.png
+    - assets/images/motivated.png
+    - assets/images/lovely.png
+    - assets/images/lofi.png
+    - assets/images/headphone.png
+    - assets/images/dreamy.png
+    - assets/images/dana del rey.png
+    - assets/images/bird of feather.png
